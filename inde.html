@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COKIESVI - Healthy Moringa Cookies Anti-Anemia</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        moringa: {
+                            50: '#f2fbf5',
+                            100: '#e1f7e8',
+                            200: '#c3eed2',
+                            300: '#94dfb0',
+                            400: '#5dc786',
+                            500: '#36ab65',
+                            600: '#268b4f',
+                            700: '#216e41',
+                            800: '#1d5736',
+                            900: '#19482e',
+                        },
+                        cookie: {
+                            light: '#fef3c7',
+                            DEFAULT: '#d97706',
+                            dark: '#92400e'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap');
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f7fcf9;
+        }
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        .float-doll {
+            animation: floatDoll 3s infinite ease-in-out;
+        }
+        @keyframes floatDoll {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(2deg); }
+        }
+        .pulse-ring {
+            animation: pulseRing 2s infinite;
+        }
+        @keyframes pulseRing {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(54, 171, 101, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 12px rgba(54, 171, 101, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(54, 171, 101, 0); }
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased min-h-screen flex flex-col">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="sticky top-0 z-50 glassmorphism border-b border-moringa-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <!-- Brand & Mini Mascot -->
+                <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 bg-moringa-600 rounded-2xl flex items-center justify-center text-white shadow-md shadow-moringa-200 relative overflow-hidden">
+                        <!-- Mini Boneka Kelor SVG -->
+                        <svg class="w-8 h-8" viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="36" r="18" fill="#FDE68A"/>
+                            <path d="M22 18C22 12 28 8 32 14C36 8 42 12 42 18C42 22 32 24 32 24C32 24 22 22 22 18Z" fill="#268B4F"/>
+                            <circle cx="26" cy="34" r="2.5" fill="#1E293B"/>
+                            <circle cx="38" cy="34" r="2.5" fill="#1E293B"/>
+                            <path d="M28 41C30 44 34 44 36 41" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/>
+                            <circle cx="22" cy="38" r="2.5" fill="#FDA4AF" opacity="0.7"/>
+                            <circle cx="42" cy="38" r="2.5" fill="#FDA4AF" opacity="0.7"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-black text-xl tracking-tight text-moringa-800">COKIESVI</span>
+                        <span class="block text-[10px] text-moringa-600 font-bold uppercase tracking-wider -mt-1">Moringa Anti-Anemia Cookies</span>
+                    </div>
+                </div>
+
+                <!-- Navigation Menu -->
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#anatomi" class="text-slate-700 hover:text-moringa-600 font-bold text-xs transition">Khasiat & Anatomi</a>
+                    <a href="#bahan" class="text-slate-700 hover:text-moringa-600 font-bold text-xs transition">Bahan Alami</a>
+                    <a href="#kalkulator" class="text-slate-700 hover:text-moringa-600 font-bold text-xs transition">Kalkulator Dosis</a>
+                    <a href="#skrining" class="text-slate-700 hover:text-moringa-600 font-bold text-xs transition">Cek Risiko Anemia</a>
+                    <a href="#literasi" class="text-slate-700 hover:text-moringa-600 font-bold text-xs transition">Literasi Pedia</a>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="flex items-center gap-2">
+                    <a href="#pesan" class="bg-moringa-600 hover:bg-moringa-700 text-white font-extrabold text-xs px-4 py-2.5 rounded-xl shadow-md shadow-moringa-200 transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-bag-shopping"></i> Pesan Sekarang
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION WITH CUTE MORINGA DOLL MASCOT -->
+    <header class="relative overflow-hidden bg-gradient-to-br from-moringa-50 via-white to-moringa-100 py-14 md:py-20 px-4 border-b border-moringa-200">
+        <!-- Decorative Elements -->
+        <div class="absolute top-10 left-10 w-64 h-64 bg-moringa-200 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
+        <div class="absolute bottom-10 right-10 w-72 h-72 bg-amber-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30"></div>
+
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <!-- Left Text -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2 bg-white border border-moringa-200 px-4 py-1.5 rounded-full shadow-sm">
+                        <span class="w-2.5 h-2.5 rounded-full bg-moringa-500 animate-ping"></span>
+                        <span class="text-xs font-extrabold text-moringa-800 uppercase tracking-wider">Camilan Sehat Kaya Zat Besi Alami</span>
+                    </div>
+
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-black text-slate-900 leading-tight">
+                        Cegah Anemia dengan Kelezatan <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-moringa-600 to-emerald-500">COKIESVI Daun Kelor</span>
+                    </h1>
+
+                    <p class="text-base md:text-lg text-slate-700 leading-relaxed max-w-2xl mx-auto lg:mx-0 font-medium">
+                        Inovasi cookies renyah berbasis ekstrak &amp; serbuk halus <strong>Daun Kelor (<em>Moringa oleifera</em>)</strong> tinggi zat besi (Fe) dan Vitamin C. Solusi cerdas pendamping gizi harian untuk meningkatkan kadar hemoglobin tanpa rasa langu!
+                    </p>
+
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#pesan" class="bg-moringa-600 hover:bg-moringa-700 text-white font-extrabold px-7 py-4 rounded-2xl shadow-lg shadow-moringa-300 transition transform hover:-translate-y-0.5 flex items-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> Order via WhatsApp
+                        </a>
+                        <a href="#anatomi" class="bg-white hover:bg-moringa-50 text-moringa-800 border-2 border-moringa-200 font-extrabold px-6 py-4 rounded-2xl shadow-sm transition transform hover:-translate-y-0.5 flex items-center gap-2">
+                            <i class="fa-solid fa-magnifying-glass-chart"></i> Lihat Khasiat Ilmiah
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Cute Moringa Chef Doll Mascot & Cookie Illustration -->
+                <div class="lg:col-span-5 flex flex-col items-center justify-center relative">
+                    <div class="relative w-80 h-80 flex items-center justify-center float-doll">
+                        <!-- Aura Glow -->
+                        <div class="absolute inset-4 bg-gradient-to-tr from-moringa-300 to-amber-200 rounded-full filter blur-2xl opacity-50"></div>
+                        
+                        <!-- Custom Cute Mascot Boneka Koki Kelor "Chef Vivi" (SVG) -->
+                        <svg class="w-72 h-72 relative z-10 drop-shadow-xl" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Topi Koki -->
+                            <path d="M75 65C60 65 55 45 70 38C72 22 95 18 105 28C115 15 138 18 142 32C158 32 165 52 150 65H75Z" fill="#FFFFFF" stroke="#268B4F" stroke-width="3"/>
+                            <rect x="78" y="62" width="70" height="12" rx="4" fill="#E1F7E8" stroke="#268B4F" stroke-width="2.5"/>
+                            <!-- Daun Kelor Hiasan Topi -->
+                            <path d="M135 58C145 48 158 52 152 62C146 66 135 58 135 58Z" fill="#36AB65"/>
+                            <path d="M142 64C152 58 162 65 154 72C146 74 142 64 142 64Z" fill="#268B4F"/>
+
+                            <!-- Telinga Boneka -->
+                            <circle cx="65" cy="110" r="14" fill="#FDE68A" stroke="#D97706" stroke-width="2.5"/>
+                            <circle cx="161" cy="110" r="14" fill="#FDE68A" stroke="#D97706" stroke-width="2.5"/>
+
+                            <!-- Kepala Boneka -->
+                            <rect x="68" y="72" width="90" height="78" rx="40" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+                            
+                            <!-- Poni Rambut Hijau Daun -->
+                            <path d="M72 95C80 75 100 72 113 85C125 72 146 75 154 95C142 85 125 88 113 92C100 88 84 85 72 95Z" fill="#268B4F"/>
+
+                            <!-- Mata Lucu Berbinar -->
+                            <circle cx="93" cy="110" r="6.5" fill="#1E293B"/>
+                            <circle cx="95" cy="108" r="2.2" fill="#FFFFFF"/>
+                            <circle cx="133" cy="110" r="6.5" fill="#1E293B"/>
+                            <circle cx="135" cy="108" r="2.2" fill="#FFFFFF"/>
+
+                            <!-- Pipi Merona -->
+                            <ellipse cx="83" cy="121" rx="6" ry="3.5" fill="#FDA4AF" opacity="0.8"/>
+                            <ellipse cx="143" cy="121" rx="6" ry="3.5" fill="#FDA4AF" opacity="0.8"/>
+
+                            <!-- Senyum Manis -->
+                            <path d="M105 122C109 128 117 128 121 122" stroke="#92400E" stroke-width="3" stroke-linecap="round"/>
+
+                            <!-- Badan & Baju Koki Hijau -->
+                            <path d="M78 150C78 145 148 145 148 150L158 205H68L78 150Z" fill="#36AB65" stroke="#1D5736" stroke-width="3"/>
+                            <!-- Kerah & Kancing Baju -->
+                            <path d="M98 148L113 162L128 148" fill="#FFFFFF" stroke="#1D5736" stroke-width="2"/>
+                            <circle cx="113" cy="172" r="3" fill="#FFFFFF"/>
+                            <circle cx="113" cy="184" r="3" fill="#FFFFFF"/>
+
+                            <!-- Tangan Kiri Melambai -->
+                            <path d="M72 158C52 150 45 135 55 128C63 123 73 138 76 148" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+
+                            <!-- Tangan Kanan Memegang Cookies COKIESVI Besar -->
+                            <circle cx="168" cy="165" r="28" fill="#D97706" stroke="#78350F" stroke-width="3"/>
+                            <!-- Tekstur Hijau Kelor & Chocochips di Cookies -->
+                            <circle cx="158" cy="155" r="3.5" fill="#19482E"/>
+                            <circle cx="176" cy="158" r="4" fill="#451A03"/>
+                            <circle cx="165" cy="175" r="4" fill="#19482E"/>
+                            <circle cx="178" cy="172" r="3" fill="#451A03"/>
+                            <circle cx="155" cy="168" r="2.5" fill="#268B4F"/>
+                            <!-- Tangan Boneka Memegang -->
+                            <circle cx="148" cy="168" r="9" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+                        </svg>
+
+                        <!-- Speech Bubble Maskot -->
+                        <div class="absolute -bottom-2 bg-white border-2 border-moringa-500 px-4 py-2 rounded-2xl shadow-md text-center z-20">
+                            <p class="text-xs font-extrabold text-moringa-800">"Hai! Aku Vivi! Yuk cegah anemia dengan ngemil COKIESVI!" 🍪🌿</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-20">
+
+        <!-- BAGIAN 1: TAMPILAN GAMBAR COOKIES & PANAH KHASIAT ILMIAH -->
+        <section id="anatomi" class="bg-white rounded-3xl border border-moringa-200 shadow-lg p-6 md:p-12 relative overflow-hidden">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="bg-moringa-100 text-moringa-800 text-xs font-extrabold px-3.5 py-1.5 rounded-full uppercase tracking-wider">Anatomi &amp; Sains Produk</span>
+                <h2 class="text-3xl md:text-4xl font-black text-slate-900 mt-3 mb-3">Tampilan COKIESVI &amp; Panah Khasiat Ilmiah</h2>
+                <p class="text-slate-600 text-sm md:text-base font-medium">
+                    Setiap keping <strong>COKIESVI</strong> diformulasikan secara presisi. Perhatikan panah mekanisme ilmiah yang terkandung di dalam tekstur renyah cookies daun kelor kami:
+                </p>
+            </div>
+
+            <!-- Interactive Cookie Anatomy Diagram -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                
+                <!-- Kolom Kiri: 2 Panah Khasiat -->
+                <div class="lg:col-span-4 space-y-6 order-2 lg:order-1">
+                    <!-- Card Panah 1 -->
+                    <div class="bg-moringa-50 border-2 border-moringa-200 p-5 rounded-2xl relative shadow-sm hover:border-moringa-500 transition">
+                        <div class="flex items-center gap-2.5 mb-2">
+                            <span class="w-8 h-8 rounded-xl bg-moringa-600 text-white font-black flex items-center justify-center text-sm">1</span>
+                            <h4 class="font-extrabold text-moringa-900 text-base">Zat Besi Non-Heme Tinggi</h4>
+                        </div>
+                        <p class="text-xs text-slate-700 leading-relaxed font-medium">
+                            Serbuk daun kelor mengandung <strong>28,2 mg Zat Besi (Fe) per 100g</strong> (25x lebih tinggi dari bayam) yang berperan langsung sebagai inti pembentukan <strong>Hemoglobin (Hb)</strong> pengikat oksigen dalam sel darah merah.
+                        </p>
+                        <!-- Visual Panah ke Kanan (Desktop) -->
+                        <div class="hidden lg:flex items-center absolute -right-8 top-1/2 transform -translate-y-1/2 text-moringa-600 z-20">
+                            <div class="w-6 h-1 bg-moringa-600"></div>
+                            <i class="fa-solid fa-caret-right text-xl -ml-1"></i>
+                        </div>
+                    </div>
+
+                    <!-- Card Panah 2 -->
+                    <div class="bg-amber-50 border-2 border-amber-200 p-5 rounded-2xl relative shadow-sm hover:border-amber-500 transition">
+                        <div class="flex items-center gap-2.5 mb-2">
+                            <span class="w-8 h-8 rounded-xl bg-amber-600 text-white font-black flex items-center justify-center text-sm">2</span>
+                            <h4 class="font-extrabold text-amber-950 text-base">Booster Absorpsi Vitamin C</h4>
+                        </div>
+                        <p class="text-xs text-slate-700 leading-relaxed font-medium">
+                            Kandungan <strong>Vitamin C alami</strong> pada kelor mereduksi ion ferri (Fe³⁺) menjadi bentuk ferro (Fe²⁺) yang mudah diserap usus halus, meningkatkan bioavailabilitas zat besi hingga <strong>3x lipat</strong>.
+                        </p>
+                        <!-- Visual Panah ke Kanan (Desktop) -->
+                        <div class="hidden lg:flex items-center absolute -right-8 top-1/2 transform -translate-y-1/2 text-amber-600 z-20">
+                            <div class="w-6 h-1 bg-amber-600"></div>
+                            <i class="fa-solid fa-caret-right text-xl -ml-1"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kolom Tengah: Visual Gambar Cookies Besar -->
+                <div class="lg:col-span-4 flex flex-col items-center justify-center order-1 lg:order-2 my-4">
+                    <div class="relative w-64 h-64 md:w-72 md:h-72 flex items-center justify-center">
+                        <!-- Lingkaran Radar / Pulse -->
+                        <div class="absolute inset-0 rounded-full border-2 border-dashed border-moringa-400 animate-spin" style="animation-duration: 25s;"></div>
+                        <div class="w-56 h-56 md:w-64 md:h-64 rounded-full bg-gradient-to-br from-amber-100 to-moringa-100 shadow-inner flex items-center justify-center p-4 relative pulse-ring">
+                            <!-- Gambar Cookies COKIESVI (dengan fallback ilustrasi SVG HD jika file gambar eksternal belum ada) -->
+                            <img src="produk COKIESVI.png" alt="Cookies Daun Kelor COKIESVI" class="w-full h-full object-contain rounded-full drop-shadow-xl" onerror="this.style.display='none'; document.getElementById('svgCookieFallback').classList.remove('hidden');">
+                            
+                            <!-- Fallback SVG Ilustrasi Cookies Moringa yang Detail -->
+                            <svg id="svgCookieFallback" class="hidden w-full h-full drop-shadow-xl" viewBox="0 0 200 200" fill="none">
+                                <!-- Base Adonan Cookies Panggang Keemasan -->
+                                <circle cx="100" cy="100" r="88" fill="#D97706"/>
+                                <circle cx="100" cy="100" r="82" fill="#F59E0B"/>
+                                <!-- Tekstur Remah & Serbuk Hijau Daun Kelor -->
+                                <path d="M40 80C60 60 140 60 160 85C170 110 150 155 100 165C50 160 30 120 40 80Z" fill="#B45309" opacity="0.25"/>
+                                <!-- Taburan Butiran Daun Kelor Hijau (Moringa Flakes) -->
+                                <ellipse cx="65" cy="65" rx="7" ry="4" transform="rotate(-25 65 65)" fill="#1D5736"/>
+                                <ellipse cx="135" cy="70" rx="8" ry="4.5" transform="rotate(30 135 70)" fill="#268B4F"/>
+                                <ellipse cx="100" cy="52" rx="6" ry="3.5" fill="#19482E"/>
+                                <ellipse cx="55" cy="115" rx="7" ry="4" transform="rotate(15 55 115)" fill="#268B4F"/>
+                                <ellipse cx="145" cy="120" rx="7" ry="4" transform="rotate(-40 145 120)" fill="#1D5736"/>
+                                <ellipse cx="95" cy="148" rx="8" ry="4" transform="rotate(10 95 148)" fill="#268B4F"/>
+                                <ellipse cx="115" cy="105" rx="6" ry="3" fill="#19482E"/>
+                                <!-- Choco Chips & Kacang Almond -->
+                                <path d="M80 85C80 78 92 78 92 85C92 90 80 90 80 85Z" fill="#451A03"/>
+                                <path d="M120 88C120 81 132 81 132 88C132 93 120 93 120 88Z" fill="#451A03"/>
+                                <path d="M75 125C75 118 87 118 87 125C87 130 75 130 75 125Z" fill="#451A03"/>
+                                <path d="M118 130C118 123 130 123 130 130C130 135 118 135 118 130Z" fill="#451A03"/>
+                                <!-- Highlight Kilau -->
+                                <path d="M55 45C75 30 115 28 140 40" stroke="#FEF3C7" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <span class="mt-4 bg-slate-900 text-white text-[11px] font-bold px-3.5 py-1 rounded-full">
+                        1 Keping = ±25g (Kaya Fe, Asam Folat &amp; Vit C)
+                    </span>
+                </div>
+
+                <!-- Kolom Kanan: 2 Panah Khasiat -->
+                <div class="lg:col-span-4 space-y-6 order-3">
+                    <!-- Card Panah 3 -->
+                    <div class="bg-emerald-50 border-2 border-emerald-200 p-5 rounded-2xl relative shadow-sm hover:border-emerald-500 transition">
+                        <!-- Visual Panah ke Kiri (Desktop) -->
+                        <div class="hidden lg:flex items-center absolute -left-8 top-1/2 transform -translate-y-1/2 text-emerald-600 z-20">
+                            <i class="fa-solid fa-caret-left text-xl -mr-1"></i>
+                            <div class="w-6 h-1 bg-emerald-600"></div>
+                        </div>
+                        <div class="flex items-center gap-2.5 mb-2">
+                            <span class="w-8 h-8 rounded-xl bg-emerald-600 text-white font-black flex items-center justify-center text-sm">3</span>
+                            <h4 class="font-extrabold text-emerald-950 text-base">Asam Folat &amp; Vitamin B12</h4>
+                        </div>
+                        <p class="text-xs text-slate-700 leading-relaxed font-medium">
+                            Mendukung proses <strong>Eritropoiesis</strong> (pematangan sel darah merah di sumsum tulang) sehingga sel eritrosit terbentuk sempurna dan mencegah anemia megaloblastik.
+                        </p>
+                    </div>
+
+                    <!-- Card Panah 4 -->
+                    <div class="bg-purple-50 border-2 border-purple-200 p-5 rounded-2xl relative shadow-sm hover:border-purple-500 transition">
+                        <!-- Visual Panah ke Kiri (Desktop) -->
+                        <div class="hidden lg:flex items-center absolute -left-8 top-1/2 transform -translate-y-1/2 text-purple-600 z-20">
+                            <i class="fa-solid fa-caret-left text-xl -mr-1"></i>
+                            <div class="w-6 h-1 bg-purple-600"></div>
+                        </div>
+                        <div class="flex items-center gap-2.5 mb-2">
+                            <span class="w-8 h-8 rounded-xl bg-purple-600 text-white font-black flex items-center justify-center text-sm">4</span>
+                            <h4 class="font-extrabold text-purple-950 text-base">Antioksidan Quercetin &amp; Protein</h4>
+                        </div>
+                        <p class="text-xs text-slate-700 leading-relaxed font-medium">
+                            Asam amino esensial membentuk rantai <strong>Globin</strong>, sementara polifenol <em>Quercetin</em> melindungi membran sel darah merah dari kerusakan stres oksidatif.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- BAGIAN 2: KOMPOSISI BAHAN ALAMI DI DALAMNYA -->
+        <section id="bahan" class="space-y-8">
+            <div class="flex flex-col md:flex-row justify-between items-end gap-4">
+                <div>
+                    <span class="bg-moringa-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase">100% Bahan Alami Pilihan</span>
+                    <h2 class="text-3xl font-black text-slate-900 mt-2">Apa Saja Bahan di Dalam COKIESVI?</h2>
+                </div>
+                <p class="text-slate-600 text-sm max-w-md font-medium">
+                    Tanpa pengawet buatan dan tanpa pemanis sintetik. Diolah higienis untuk menjaga keutuhan nutrisi mikro daun kelor.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Bahan 1 -->
+                <div class="bg-white p-6 rounded-3xl border border-moringa-100 shadow-sm hover:shadow-md transition flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-2xl bg-moringa-100 text-moringa-700 flex items-center justify-center text-xl flex-shrink-0">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-extrabold text-slate-900 text-base mb-1">Serbuk Daun Kelor Organik</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Diproses dengan metode pengeringan suhu rendah (*low-temperature drying*) sehingga warna hijau segar, zat besi (Fe), kalsium, dan vitamin tetap terjaga tanpa bau langu.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Bahan 2 -->
+                <div class="bg-white p-6 rounded-3xl border border-moringa-100 shadow-sm hover:shadow-md transition flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl flex-shrink-0">
+                        <i class="fa-solid fa-wheat-awn"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-extrabold text-slate-900 text-base mb-1">Tepung Mocaf &amp; Gandum Utuh</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Perpaduan tepung singkong fermentasi (Mocaf) bebas gluten dan gandum utuh kaya serat pangan yang ramah bagi pencernaan dan memberikan tekstur renyah.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Bahan 3 -->
+                <div class="bg-white p-6 rounded-3xl border border-moringa-100 shadow-sm hover:shadow-md transition flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-2xl bg-orange-100 text-orange-700 flex items-center justify-center text-xl flex-shrink-0">
+                        <i class="fa-solid fa-jar"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-extrabold text-slate-900 text-base mb-1">Sari Kurma &amp; Gula Aren Murni</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Pemanis alami berindeks glikemik rendah yang sekaligus menyumbang tambahan zat besi alami dan energi cepat bagi tubuh.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Bahan 4 -->
+                <div class="bg-white p-6 rounded-3xl border border-moringa-100 shadow-sm hover:shadow-md transition flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-2xl bg-yellow-100 text-yellow-700 flex items-center justify-center text-xl flex-shrink-0">
+                        <i class="fa-solid fa-egg"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-extrabold text-slate-900 text-base mb-1">Telur Ayam Kampung Omega</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Sumber protein hewani berkualitas tinggi yang membantu mengoptimalkan penyerapan zat besi nabati (*enhancer effect*) dalam saluran cerna.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Bahan 5 -->
+                <div class="bg-white p-6 rounded-3xl border border-moringa-100 shadow-sm hover:shadow-md transition flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-2xl bg-stone-100 text-stone-700 flex items-center justify-center text-xl flex-shrink-0">
+                        <i class="fa-solid fa-cookie"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-extrabold text-slate-900 text-base mb-1">Dark Choco Chips &amp; Almond</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Taburan cokelat hitam asli dan irisan kacang almond panggang yang kaya magnesium dan tembaga (Cu) untuk membantu metabolisme pembentukan sel darah.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Bahan 6 -->
+                <div class="bg-white p-6 rounded-3xl border border-moringa-100 shadow-sm hover:shadow-md transition flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-2xl bg-lime-100 text-lime-700 flex items-center justify-center text-xl flex-shrink-0">
+                        <i class="fa-solid fa-lemon"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-extrabold text-slate-900 text-base mb-1">Ekstrak Jeruk Nipis / Lemon</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Memberikan aroma segar alami sekaligus mengunci kadar Vitamin C di dalam adonan agar zat besi kelor terserap sempurna oleh tubuh.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- BAGIAN 3: KALKULATOR DOSIS & KEBUTUHAN ZAT BESI -->
+        <section id="kalkulator" class="bg-white rounded-3xl border border-moringa-200 shadow-md p-6 md:p-10">
+            <div class="max-w-5xl mx-auto">
+                <div class="flex items-center gap-3 mb-2">
+                    <span class="bg-moringa-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase">Fitur Pintar</span>
+                    <h2 class="text-2xl md:text-3xl font-black text-slate-900">Kalkulator Dosis Harian COKIESVI</h2>
+                </div>
+                <p class="text-slate-600 text-sm mb-8 font-medium">
+                    Hitung berapa keping <strong>COKIESVI</strong> yang disarankan untuk dikonsumsi setiap hari guna membantu memenuhi Angka Kecukupan Gizi (AKG) Zat Besi Anda.
+                </p>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- Form Input -->
+                    <div class="lg:col-span-6 bg-moringa-50/70 p-6 rounded-2xl border border-moringa-200 space-y-5">
+                        <div>
+                            <label class="block text-xs font-extrabold text-slate-800 uppercase tracking-wider mb-2">1. Kategori Usia &amp; Kondisi</label>
+                            <select id="kategoriPengguna" class="w-full border border-moringa-300 rounded-xl px-4 py-3 bg-white focus:ring-2 focus:ring-moringa-500 focus:outline-none font-bold text-sm text-slate-800">
+                                <option value="anak">Anak-anak (Usia 4 - 9 Tahun)</option>
+                                <option value="remaja_putri" selected>Remaja Putri / Wanita Usia Subur (13 - 29 Tahun)</option>
+                                <option value="pria_dewasa">Remaja Putra / Dewasa Pria</option>
+                                <option value="ibu_hamil">Ibu Hamil / Menyusui</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-extrabold text-slate-800 uppercase tracking-wider mb-2">2. Tujuan Konsumsi</label>
+                            <div class="grid grid-cols-2 gap-3">
+                                <label class="border-2 border-moringa-200 bg-white rounded-xl p-3 text-center cursor-pointer hover:border-moringa-500 transition">
+                                    <input type="radio" name="tujuanDosis" value="preventif" class="sr-only" checked onchange="hitungDosisCookies()">
+                                    <span class="text-xs font-extrabold text-moringa-800 block">Pencegahan Harian</span>
+                                    <span class="text-[10px] text-slate-500">Jaga stamina &amp; Hb</span>
+                                </label>
+                                <label class="border-2 border-moringa-200 bg-white rounded-xl p-3 text-center cursor-pointer hover:border-moringa-500 transition">
+                                    <input type="radio" name="tujuanDosis" value="pemulihan" class="sr-only" onchange="hitungDosisCookies()">
+                                    <span class="text-xs font-extrabold text-amber-700 block">Gejala 5L / Haid</span>
+                                    <span class="text-[10px] text-slate-500">Butuh ekstra zat besi</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="button" onclick="hitungDosisCookies()" class="w-full bg-moringa-600 hover:bg-moringa-700 text-white font-extrabold py-3.5 px-6 rounded-xl transition shadow-md flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-calculator"></i> Hitung Rekomendasi Keping
+                        </button>
+                    </div>
+
+                    <!-- Output Card -->
+                    <div class="lg:col-span-6 bg-gradient-to-br from-moringa-900 to-emerald-950 text-white p-8 rounded-3xl relative overflow-hidden shadow-xl">
+                        <div class="absolute -right-8 -top-8 w-32 h-32 bg-moringa-500 rounded-full filter blur-2xl opacity-30"></div>
+                        
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <span class="text-moringa-300 text-[11px] font-extrabold uppercase tracking-widest block">Takaran Sajian Harian</span>
+                                <h3 class="text-xl font-black mt-0.5">Rekomendasi Chef Vivi</h3>
+                            </div>
+                            <span class="bg-moringa-700 text-moringa-100 text-[10px] font-bold px-3 py-1 rounded-full">AKG Zat Besi</span>
+                        </div>
+
+                        <div class="my-6 text-center bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl py-5 px-4">
+                            <div id="hasilKeping" class="text-5xl font-black text-amber-300 mb-1">3 <span class="text-xl text-white font-bold">Keping / Hari</span></div>
+                            <p id="waktuKonsumsi" class="text-xs text-moringa-100 font-medium">Disarankan: 2 keping pagi saat sarapan &amp; 1 keping sore hari</p>
+                        </div>
+
+                        <div class="space-y-2 text-xs text-moringa-100">
+                            <div class="flex justify-between border-b border-white/10 pb-1.5">
+                                <span>Estimasi Asupan Zat Besi (Fe):</span>
+                                <strong id="estimasiFe" class="text-white">± 6.5 mg Fe alami</strong>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Tips Penyerapan Optimal:</span>
+                                <strong class="text-amber-300">Hindari minum teh/kopi 1 jam setelah makan</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- BAGIAN 4: SKRINING GEJALA ANEMIA (5L) -->
+        <section id="skrining" class="bg-white rounded-3xl border border-moringa-200 shadow-md p-6 md:p-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 space-y-5">
+                    <span class="bg-amber-100 text-amber-800 text-xs font-extrabold px-3 py-1 rounded-full uppercase">Cek Dini 5L</span>
+                    <h2 class="text-2xl md:text-3xl font-black text-slate-900">Skrining Cepat Risiko Anemia</h2>
+                    <p class="text-slate-600 text-sm font-medium">
+                        Centang kondisi yang sering Anda alami dalam 2 minggu terakhir untuk mengetahui tingkat kerentanan anemia defisiensi besi:
+                    </p>
+
+                    <div class="space-y-3" id="checklistAnemia">
+                        <label class="flex items-center gap-3 p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:bg-moringa-50 cursor-pointer transition">
+                            <input type="checkbox" value="2" class="w-5 h-5 rounded text-moringa-600 focus:ring-moringa-500">
+                            <span class="text-xs md:text-sm font-bold text-slate-800">Sering merasa 5L (Lemah, Letih, Lesu, Lelah, dan Lalai/sulit fokus)</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:bg-moringa-50 cursor-pointer transition">
+                            <input type="checkbox" value="2" class="w-5 h-5 rounded text-moringa-600 focus:ring-moringa-500">
+                            <span class="text-xs md:text-sm font-bold text-slate-800">Kelopak mata bagian dalam, bibir, atau telapak tangan tampak pucat</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:bg-moringa-50 cursor-pointer transition">
+                            <input type="checkbox" value="2" class="w-5 h-5 rounded text-moringa-600 focus:ring-moringa-500">
+                            <span class="text-xs md:text-sm font-bold text-slate-800">Sering pusing berkunang-kunang saat bangkit dari duduk/jongkok</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:bg-moringa-50 cursor-pointer transition">
+                            <input type="checkbox" value="2" class="w-5 h-5 rounded text-moringa-600 focus:ring-moringa-500">
+                            <span class="text-xs md:text-sm font-bold text-slate-800">Jarang mengonsumsi sayuran hijau, daging merah, atau sedang menstruasi berat</span>
+                        </label>
+                    </div>
+
+                    <button type="button" onclick="cekRisikoAnemia()" class="bg-slate-900 hover:bg-slate-800 text-white font-extrabold px-6 py-3.5 rounded-xl text-sm transition shadow">
+                        <i class="fa-solid fa-heart-pulse mr-1.5 text-rose-400"></i> Analisis Gejala Sekarang
+                    </button>
+                </div>
+
+                <!-- Hasil Skrining -->
+                <div class="lg:col-span-5 bg-moringa-50 border-2 border-moringa-200 rounded-3xl p-7 text-center space-y-4">
+                    <div class="w-16 h-16 bg-white rounded-full mx-auto flex items-center justify-center text-3xl text-moringa-600 shadow-sm">
+                        <i class="fa-solid fa-notes-medical"></i>
+                    </div>
+                    <h3 class="font-black text-lg text-slate-900">Status Indikasi Anda</h3>
+                    <div id="badgeAnemia" class="inline-block bg-white text-slate-700 border border-slate-200 font-extrabold text-xs px-4 py-1.5 rounded-full">
+                        Menunggu Pemeriksaan
+                    </div>
+                    <p id="pesanAnemia" class="text-xs text-slate-700 leading-relaxed font-medium">
+                        Silakan centang gejala di samping lalu tekan tombol analisis. COKIESVI siap menjadi sahabat nutrisi harian Anda!
+                    </p>
+                    <p class="text-[10px] text-slate-500 italic pt-2 border-t border-moringa-200">
+                        *Catatan: Skrining ini bersifat edukatif preventif. Pemeriksaan kadar Hemoglobin (Hb) akurat tetap disarankan melalui tenaga medis/puskesmas.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- BAGIAN 5: LITERASI PEDIA (EDUKASI SAINS KELOR & ANEMIA) -->
+        <section id="literasi" class="bg-white rounded-3xl border border-moringa-200 shadow-md p-6 md:p-12">
+            <div class="max-w-4xl mx-auto">
+                <div class="flex items-center gap-3 mb-3">
+                    <span class="bg-moringa-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase">Literasi Pedia</span>
+                    <h2 class="text-2xl md:text-3xl font-black text-slate-900">Ensiklopedia Sains: Daun Kelor &amp; Anemia</h2>
+                </div>
+                <p class="text-slate-700 text-sm md:text-base font-medium mb-8 leading-relaxed">
+                    Pelajari fakta ilmiah mengapa <em>Moringa oleifera</em> dijuluki sebagai <strong>"The Miracle Tree"</strong> dan bagaimana perannya dalam memutus rantai anemia pada remaja dan anak-anak.
+                </p>
+
+                <!-- Kartu Fakta Angka -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                    <div class="bg-moringa-50 border border-moringa-200 p-4 rounded-2xl text-center">
+                        <span class="text-2xl md:text-3xl font-black text-moringa-700 block">25x</span>
+                        <span class="text-[11px] font-bold text-slate-800">Lebih banyak Zat Besi dibanding Bayam</span>
+                    </div>
+                    <div class="bg-amber-50 border border-amber-200 p-4 rounded-2xl text-center">
+                        <span class="text-2xl md:text-3xl font-black text-amber-700 block">7x</span>
+                        <span class="text-[11px] font-bold text-slate-800">Lebih tinggi Vitamin C dibanding Jeruk</span>
+                    </div>
+                    <div class="bg-emerald-50 border border-emerald-200 p-4 rounded-2xl text-center">
+                        <span class="text-2xl md:text-3xl font-black text-emerald-700 block">9x</span>
+                        <span class="text-[11px] font-bold text-slate-800">Lebih kaya Protein dibanding Yoghurt</span>
+                    </div>
+                    <div class="bg-teal-50 border border-teal-200 p-4 rounded-2xl text-center">
+                        <span class="text-2xl md:text-3xl font-black text-teal-700 block">17x</span>
+                        <span class="text-[11px] font-bold text-slate-800">Lebih tinggi Kalsium dibanding Susu</span>
+                    </div>
+                </div>
+
+                <!-- Accordion Artikel Literasi (Teks Hitam/Gelap Super Jelas) -->
+                <div class="space-y-4">
+                    <details class="group bg-slate-50 border border-slate-200 rounded-2xl p-5 cursor-pointer" open>
+                        <summary class="font-extrabold text-sm md:text-base text-slate-900 flex justify-between items-center list-none">
+                            <span>1. Mengapa Anemia Defisiensi Besi Berbahaya Bagi Produktivitas &amp; Prestasi?</span>
+                            <i class="fa-solid fa-chevron-down text-xs text-moringa-700 transition group-open:rotate-180"></i>
+                        </summary>
+                        <div class="mt-3 text-xs md:text-sm text-slate-800 leading-relaxed space-y-2 font-medium">
+                            <p>
+                                Anemia terjadi ketika kadar <strong>Hemoglobin (Hb)</strong> di dalam sel darah merah berada di bawah batas normal. Hemoglobin bertugas mengangkut oksigen dari paru-paru ke seluruh jaringan tubuh, termasuk otak dan otot.
+                            </p>
+                            <p>
+                                Ketika tubuh kekurangan zat besi, suplai oksigen ke otak menurun drastis. Akibatnya, penderita mudah mengantuk, konsentrasi belajar menurun, imunitas melemah, dan pada remaja putri berisiko menurunkan kesiapan kesehatan di masa depan.
+                            </p>
+                        </div>
+                    </details>
+
+                    <details class="group bg-slate-50 border border-slate-200 rounded-2xl p-5 cursor-pointer">
+                        <summary class="font-extrabold text-sm md:text-base text-slate-900 flex justify-between items-center list-none">
+                            <span>2. Bagaimana Daun Kelor dalam COKIESVI Bekerja Menaikkan Kadar Hb?</span>
+                            <i class="fa-solid fa-chevron-down text-xs text-moringa-700 transition group-open:rotate-180"></i>
+                        </summary>
+                        <div class="mt-3 text-xs md:text-sm text-slate-800 leading-relaxed space-y-2 font-medium">
+                            <p>
+                                Tidak seperti sayuran hijau biasa yang zat besinya sulit diserap karena terikat asam oksalat tinggi, daun kelor memiliki rasio <strong>Zat Besi dan Vitamin C alami</strong> yang seimbang. Vitamin C bertindak sebagai agen pereduksi yang melarutkan zat besi di lambung agar mudah diserap oleh sel mukosa usus (*duodenum*).
+                            </p>
+                            <p>
+                                Ditambah dengan kandungan asam amino esensial dan asam folat, kelor menyediakan bahan baku lengkap bagi sumsum tulang untuk memproduksi sel darah merah baru secara efisien.
+                            </p>
+                        </div>
+                    </details>
+
+                    <details class="group bg-slate-50 border border-slate-200 rounded-2xl p-5 cursor-pointer">
+                        <summary class="font-extrabold text-sm md:text-base text-slate-900 flex justify-between items-center list-none">
+                            <span>3. Mengapa Diformulasikan dalam Bentuk Cookies (COKIESVI)?</span>
+                            <i class="fa-solid fa-chevron-down text-xs text-moringa-700 transition group-open:rotate-180"></i>
+                        </summary>
+                        <div class="mt-3 text-xs md:text-sm text-slate-800 leading-relaxed space-y-2 font-medium">
+                            <p>
+                                Banyak anak-anak maupun remaja enggan mengonsumsi sayur bening kelor atau tablet tambah darah karena rasa langu dan efek mual. Melalui inovasi pangan fungsional <strong>COKIESVI</strong>, serbuk daun kelor diolah menjadi cookies panggang yang renyah, manis alami dari kurma/aren, dan harum cokelat sehingga disukai semua kalangan sebagai camilan sehat harian.
+                            </p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- BAGIAN 6: PEMESANAN & CONTACT PERSON (WA & IG) -->
+        <section id="pesan" class="bg-gradient-to-br from-moringa-600 to-emerald-800 text-white rounded-3xl p-8 md:p-12 shadow-xl relative overflow-hidden">
+            <div class="absolute -right-12 -bottom-12 w-64 h-64 bg-white rounded-full opacity-10 filter blur-2xl"></div>
+
+            <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+                <div class="lg:col-span-7 space-y-5">
+                    <span class="bg-white/20 backdrop-blur-sm text-white text-xs font-extrabold px-3.5 py-1 rounded-full uppercase tracking-wider inline-block">
+                        Order &amp; Konsultasi Produk
+                    </span>
+                    <h2 class="text-3xl md:text-4xl font-black leading-tight">
+                        Siap Jadi Lebih Fit &amp; Bebas Anemia Bersama COKIESVI?
+                    </h2>
+                    <p class="text-moringa-100 text-sm md:text-base leading-relaxed font-medium">
+                        Pesan sekarang untuk stok camilan sehat keluarga Anda! Klik tombol di bawah untuk terhubung langsung dengan admin kami melalui WhatsApp atau kunjungi Instagram resmi kami untuk melihat testimoni dan update terbaru.
+                    </p>
+
+                    <!-- Info Kontak Langsung -->
+                    <div class="bg-black/20 border border-white/15 rounded-2xl p-4 flex flex-col sm:flex-row gap-4 justify-between text-xs font-bold">
+                        <div class="flex items-center gap-2.5">
+                            <i class="fa-brands fa-whatsapp text-xl text-emerald-300"></i>
+                            <div>
+                                <span class="text-moringa-200 block text-[10px]">WhatsApp Admin:</span>
+                                <span class="text-sm font-black tracking-wide">081331965094</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2.5">
+                            <i class="fa-brands fa-instagram text-xl text-pink-300"></i>
+                            <div>
+                                <span class="text-moringa-200 block text-[10px]">Instagram Resmi:</span>
+                                <span class="text-sm font-black tracking-wide">@arhanumch</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tombol Aksi -->
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="https://wa.me/6281331965094?text=Halo%20Admin%20COKIESVI%2C%20saya%20tertarik%20untuk%20memesan%20Cookies%20Daun%20Kelor%20Anti-Anemia.%20Boleh%20minta%20info%20varian%20dan%20pemesanannya%3F" target="_blank" class="flex-1 bg-white text-moringa-800 hover:bg-moringa-50 font-black py-4 px-6 rounded-2xl shadow-lg transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2 text-sm">
+                            <i class="fa-brands fa-whatsapp text-xl text-emerald-600"></i> Chat WhatsApp (081331965094)
+                        </a>
+                        <a href="https://instagram.com/arhanumch" target="_blank" class="flex-1 bg-moringa-900/70 hover:bg-moringa-900 border border-white/30 text-white font-black py-4 px-6 rounded-2xl transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2 text-sm">
+                            <i class="fa-brands fa-instagram text-xl text-pink-300"></i> Follow @arhanumch
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Maskot Penutup Lucu -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/20 p-6 rounded-3xl text-center max-w-xs float-doll">
+                        <div class="w-28 h-28 mx-auto bg-moringa-100 rounded-full flex items-center justify-center shadow-inner mb-4">
+                            <span class="text-5xl">🧸🍪</span>
+                        </div>
+                        <h4 class="font-black text-lg text-white">COKIESVI Pack</h4>
+                        <p class="text-xs text-moringa-100 mt-1 leading-relaxed">
+                            "Renyah di setiap gigitan, kaya zat besi di setiap kepingan. Ditunggu orderannya ya!"
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-white py-10 mt-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 bg-moringa-600 rounded-xl flex items-center justify-center font-black text-white">C</div>
+                <div>
+                    <span class="font-black text-base tracking-tight">COKIESVI</span>
+                    <span class="block text-[10px] text-slate-400">Healthy Moringa Cookies Anti-Anemia</span>
+                </div>
+            </div>
+            <div class="text-xs text-slate-400 text-center md:text-right">
+                <p>WhatsApp: <a href="https://wa.me/6281331965094" target="_blank" class="text-moringa-400 hover:underline font-bold">081331965094</a> | Instagram: <a href="https://instagram.com/arhanumch" target="_blank" class="text-moringa-400 hover:underline font-bold">@arhanumch</a></p>
+                <p class="mt-1">&copy; 2026 COKIESVI Official. Sehat Alami Bersama Daun Kelor.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT INTERAKTIF -->
+    <script>
+        // 1. KALKULATOR DOSIS COOKIES DAUN KELOR
+        function hitungDosisCookies() {
+            const kategori = document.getElementById('kategoriPengguna').value;
+            const tujuan = document.querySelector('input[name="tujuanDosis"]:checked').value;
+
+            let keping = 2;
+            let feMg = 4.5;
+            let saranWaktu = "";
+
+            if (kategori === 'anak') {
+                keping = tujuan === 'preventif' ? 2 : 3;
+            } else if (kategori === 'remaja_putri') {
+                keping = tujuan === 'preventif' ? 3 : 4;
+            } else if (kategori === 'pria_dewasa') {
+                keping = tujuan === 'preventif' ? 2 : 3;
+            } else if (kategori === 'ibu_hamil') {
+                keping = tujuan === 'preventif' ? 4 : 5;
+            }
+
+            feMg = (keping * 2.2).toFixed(1);
+
+            if (keping === 2) {
+                saranWaktu = "Disarankan: 1 keping pagi hari & 1 keping sore hari";
+            } else if (keping === 3) {
+                saranWaktu = "Disarankan: 2 keping pagi saat sarapan & 1 keping sore hari";
+            } else if (keping === 4) {
+                saranWaktu = "Disarankan: 2 keping pagi & 2 keping sore hari";
+            } else {
+                saranWaktu = "Disarankan: 2 keping pagi, 2 keping siang & 1 keping sore hari";
+            }
+
+            document.getElementById('hasilKeping').innerHTML = `${keping} <span class="text-xl text-white font-bold">Keping / Hari</span>`;
+            document.getElementById('waktuKonsumsi').innerText = saranWaktu;
+            document.getElementById('estimasiFe').innerText = `± ${feMg} mg Fe alami + Vit C`;
+        }
+
+        // 2. SKRINING GEJALA ANEMIA (5L)
+        function cekRisikoAnemia() {
+            const checkboxes = document.querySelectorAll('#checklistAnemia input[type="checkbox"]:checked');
+            const jumlahCentang = checkboxes.length;
+
+            const badge = document.getElementById('badgeAnemia');
+            const pesan = document.getElementById('pesanAnemia');
+
+            if (jumlahCentang === 0) {
+                badge.className = "inline-block bg-emerald-100 text-emerald-800 border border-emerald-300 font-extrabold text-xs px-4 py-1.5 rounded-full";
+                badge.innerText = "RISIKO RENDAH (SEHAT)";
+                pesan.innerText = "Hebat! Anda tidak menunjukkan gejala utama anemia. Konsumsi 2 keping COKIESVI setiap hari untuk menjaga cadangan zat besi tetap optimal.";
+            } else if (jumlahCentang <= 2) {
+                badge.className = "inline-block bg-amber-100 text-amber-800 border border-amber-300 font-extrabold text-xs px-4 py-1.5 rounded-full";
+                badge.innerText = "RISIKO SEDANG (WASPADA 5L)";
+                pesan.innerText = "Tubuh Anda mulai memberi sinyal kelelahan dan butuh asupan zat besi tambahan. Rutin konsumsi 3-4 keping COKIESVI harian dan perbanyak minum air putih.";
+            } else {
+                badge.className = "inline-block bg-rose-100 text-rose-800 border border-rose-300 font-extrabold text-xs px-4 py-1.5 rounded-full animate-pulse";
+                badge.innerText = "RISIKO TINGGI (INDIKASI ANEMIA)";
+                pesan.innerText = "Anda mengalami mayoritas gejala anemia defisiensi besi. Segera tingkatkan asupan gizi tinggi Fe dengan COKIESVI serta periksakan kadar Hb Anda ke fasilitas kesehatan terdekat.";
+            }
+        }
+    </script>
+</body>
+</html>
